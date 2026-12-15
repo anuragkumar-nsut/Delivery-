@@ -1,0 +1,23 @@
+name: emberlane
+description: A single-dish Bengaluru takeaway and delivery preview
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.9.0
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.4.0
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/dum.png
+    - assets/menu.png
+    - assets/OFL.txt
+  fonts:
+    - family: Archivo
+      fonts:
+        - asset: assets/Archivo.ttf
